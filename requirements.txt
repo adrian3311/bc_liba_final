@@ -1,0 +1,14 @@
+# Kniznice pre cely projekt bc_liba
+# Instalacia: pip install -r requirements.txt
+
+pandas>=2.2.0
+requests>=2.31.0
+streamlit
+plotly
+pypdf>=6.0.0
+openmeteo-requests
+requests-cache
+retry-requests
+PyMySQL>=1.1.0,<2.0.0
+matplotlib
+

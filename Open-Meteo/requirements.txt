@@ -1,0 +1,5 @@
+openmeteo-requests
+pandas>=2.2.0
+requests-cache
+retry-requests
+
